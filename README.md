@@ -1,1 +1,1 @@
-# it-moscow-vernadskogo.
+# autozapchasti 
